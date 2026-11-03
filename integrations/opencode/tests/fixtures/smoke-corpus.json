@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://orchard-fixture.invalid/geometry",
+    "title": "INVENTED integration fixture: geometry contract",
+    "description": "Software test data, not horticultural evidence",
+    "snippets": ["This invented fixture defines a tree as a connected parent-child graph. Its fictional fruit F1 attaches through peduncle P1 to branch B1. Organ IDs must remain stable across all camera views. These statements define test data, not observations about real citrus."],
+    "meta": {"integration_fixture": true}
+  },
+  {
+    "url": "https://orchard-fixture.invalid/rendering",
+    "title": "INVENTED integration fixture: rendering contract",
+    "description": "Software test data, not a Blender documentation claim",
+    "snippets": ["The invented renderer test exports RGB, camera-space Z depth in metres, and visible organ IDs. A fixture camera has focal length 800 pixels and the fixture peduncle has diameter 0.004 metres at distance 0.4 metres. Its ideal projected width is 8 pixels. This is a specified arithmetic fixture, not a real sensor measurement."],
+    "meta": {"integration_fixture": true}
+  },
+  {
+    "url": "https://orchard-fixture.invalid/evaluation",
+    "title": "INVENTED integration fixture: evaluation contract",
+    "description": "Software test data, not experimental results",
+    "snippets": ["The invented fixture protocol checks graph connectivity, annotation IDs and projected width before rendering more views. Views of one fixture tree belong to one split. It defines a future real-only versus real-plus-synthetic comparison but contains no training run, accuracy score or demonstrated real-world transfer."],
+    "meta": {"integration_fixture": true}
+  }
+]

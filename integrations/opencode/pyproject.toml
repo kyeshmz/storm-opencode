@@ -1,0 +1,28 @@
+[project]
+name = "opencode-costorm"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "knowledge-storm==1.1.1",
+    "setuptools<81",
+    "torch==2.10.0+cpu",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+knowledge-storm = { path = "../..", editable = true }
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

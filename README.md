@@ -1,3 +1,21 @@
+## OpenCode integration in this fork
+
+This unofficial fork adds an [OpenCode-backed Co-STORM runner](integrations/opencode/README.md).
+It keeps Stanford's Co-STORM orchestration and routes its six language-model
+roles through an existing authenticated OpenCode server. Retrieval uses the
+server's search provider; semantic embeddings run locally on the CPU.
+
+The integration has an isolated, locked environment and uses this checkout's
+`knowledge_storm` source. It does not require exporting provider credentials into
+Co-STORM or using a coding agent to imitate research. Choose your connected model
+explicitly. Model access, search billing and provider limits remain separate.
+
+See [setup, commands and limitations](integrations/opencode/README.md).
+The original upstream documentation, MIT licence and citations follow below.
+This fork is not an official Stanford release or a claim of research validity.
+
+---
+
 <p align="center">
   <img src="assets/logo.svg" style="width: 25%; height: auto;">
 </p>
